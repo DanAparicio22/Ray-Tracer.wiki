@@ -1,4 +1,4 @@
-### [Home](https://github.com/DanAparicio22/Ray-Tracer/wiki/Ray-Tracer)
+### [Home](https://github.com/DanAparicio22/Ray-Tracer/wiki)
 ### [Introduction](https://github.com/DanAparicio22/Ray-Tracer/wiki#1-introduction)
 ### [Classes](https://github.com/DanAparicio22/Ray-Tracer/wiki#2-used-classes)
 * [Vector3D](https://github.com/DanAparicio22/Ray-Tracer/wiki/Vector3D)
