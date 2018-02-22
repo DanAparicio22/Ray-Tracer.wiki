@@ -6,13 +6,13 @@ In computer graphics, ray tracing is a rendering technique for generating an ima
 
 ## 2. Used classes
 
-* Point3D
-* Vector3D
-* Ray
+* [Point3D](https://github.com/DanAparicio22/Ray-Tracer/wiki/Point3D)
+* [Vector3D](https://github.com/DanAparicio22/Ray-Tracer/wiki/Vector3D)
+* [Ray](https://github.com/DanAparicio22/Ray-Tracer/wiki/Ray)
 * Sphere
 * ViewPlane
 * Normal
-* ColorRGB
+* [ColorRGB](https://github.com/DanAparicio22/Ray-Tracer/wiki/ColorRGB)
 * World
 * ShadeRec
 * Tracer
