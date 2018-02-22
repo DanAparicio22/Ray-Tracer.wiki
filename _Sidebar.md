@@ -7,3 +7,5 @@
 * [ColorRGB](https://github.com/DanAparicio22/Ray-Tracer/wiki/ColorRGB)
 ### Use
 ### Aclarations
+### [Link of repository](https://github.com/DanAparicio22/Ray-Tracer)
+### Bibliography
