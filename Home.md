@@ -1,4 +1,4 @@
-# Ray Tracer
+# Ray-Tracer
 
 ## 1. Introduction
 
